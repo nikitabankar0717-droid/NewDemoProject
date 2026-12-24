@@ -1,1 +1,3 @@
 hello
+welcome to git and github
+i am learning VSCode
